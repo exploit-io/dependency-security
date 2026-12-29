@@ -18,7 +18,7 @@ import { downloadSourceAndDockerZip } from './utils/exportZip';
 const TOTAL_SLIDES = SLIDES_META.length;
 
 export default function App() {
-  const [lang, setLang] = useState<Language>('en');
+  const [lang, setLang] = useState<Language>('fa');
   const [currentSlide, setCurrentSlide] = useState<number>(0);
   const [direction, setDirection] = useState<number>(1);
   const [transcriptOpen, setTranscriptOpen] = useState<boolean>(false);
