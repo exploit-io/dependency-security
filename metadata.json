@@ -1,0 +1,8 @@
+{
+  "name": "Dependency Network Structure & Software Supply Chain Security",
+  "description": "Interactive bilingual (English & Persian) academic presentation exploring Yoo, Craighead & Samtani (JMIS 2025) from a complex-networks perspective, with live simulations, transcript PDF export, and Docker deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
